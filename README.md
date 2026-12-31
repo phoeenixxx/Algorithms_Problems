@@ -118,6 +118,4 @@ A collection of foundational graph algorithms and **7 applied graph theory probl
   - **Kahn's Algorithm (Iterative BFS Topological Sort):** Queues all courses with in-degree `0`, schedules them one by one, and decrements the in-degrees of dependent courses.
   - **Cycle Detection:** If fewer than `n` courses are scheduled, a cycle (or self-prerequisite) exists and the program outputs `0`.
 - **Built-in Tests:** Standard CS curriculum DAG, circular dependency (`A → B → C → A`), self-prerequisite, independent courses with no prerequisites, duplicate prerequisite edges, and a disconnected DAG.
-- **Complexity:** `O(V + E)` expected time, `O(V + E)` space.```bash
-g++ -std=c++14 -O2 -Wall -Wextra problem6_konigsberg_bridges.cpp -o problem6
-./problem6
+- **Complexity:** `O(V + E)` expected time, `O(V + E)` space.
